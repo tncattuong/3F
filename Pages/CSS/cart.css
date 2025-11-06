@@ -1,0 +1,115 @@
+        .main {
+            padding: 40px 60px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff8f0;
+        }
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #ff6347;
+            white-space: nowrap;
+        }
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        th, td {
+            padding: 14px 16px;
+            text-align: left;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        th {
+            background-color: #ffe0d6;
+            color: #333;
+        }
+        td img {
+            height: 60px;
+            border-radius: 6px;
+        }
+        .btn {
+            padding: 8px 16px;
+            background-color: #ff6347;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            text-decoration: none;
+        }
+        .btn:hover {
+            background-color: #e5533d;
+        }
+        .total {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .empty-message {
+            padding: 20px;
+            background-color: #fff0f0;
+            border: 1px solid #ffcccc;
+            color: #cc0000;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+        .total-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .total-container .actions {
+            display: flex;
+            align-items: center;
+        }
+        .total-container .actions label {
+            margin-right: 20px;
+        }
+
+        td input[type="text"] {
+            width: 40px;
+            text-align: center;
+            font-size: 16px;
+            margin: 0;
+            padding: 4px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        td button {
+            background-color: #ff6347;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 5px 12px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        td button:hover {
+            background-color: #e5533d;
+        }
+
+        td .quantity-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;  
+        }
+
+        td .quantity-wrapper input[type="text"] {
+            width: 50px;
+            text-align: center;
+            font-size: 16px;
+        }

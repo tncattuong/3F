@@ -1,0 +1,266 @@
+/* Giao diện chính */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to bottom right, #f5e0c3, #eac9a5);
+  color: #111;
+}
+
+.container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.4);
+  padding: 15px 25px;
+  border-radius: 20px;
+  margin-bottom: 50px;
+}
+
+.logo img {
+  height: 40px;
+  width: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav a.active {
+  color: orange;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-wrapper {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon-wrapper:hover {
+  transform: scale(1.1);
+}
+
+/* Main Content */
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.left {
+  max-width: 550px;
+}
+
+.hours {
+  font-size: 13px;
+  color: #666;
+}
+
+.heading {
+  font-size: 60px;
+  font-weight: 450;
+  margin: 30px 0;
+}
+
+.docx {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.order-now {
+  position: fixed;
+  bottom: 80px;
+  left: 180px;
+  background-color: orange;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 16px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.order-now:hover {
+  background-color: orangered;
+  transform: scale(1.1);
+}
+
+.right {
+  position: relative;
+}
+
+.food-img {
+  width: 550px;
+}
+
+.rating {
+	position: absolute;
+	top: 100px;
+	right: 700px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 14px;
+	background-color: #fff;
+	padding: 6px 12px;
+	border-radius: 25px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 60px;
+  border-top: 1px solid #ccc;
+  padding-top: 30px;
+}
+
+.stat h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.stat p {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* User Dropdown */
+.user-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: white;
+}
+.user-email {
+  font-weight: bold;
+  font-size: 14px;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 38px;
+  right: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  min-width: 180px;
+  z-index: 1000;
+}
+.dropdown-menu a {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+.dropdown-menu a:hover {
+  background-color: #f0f0f0;
+}
+
+/* menu */
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.food-card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.food-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.food-card h3 {
+  margin: 15px 0 10px;
+  font-size: 20px;
+}
+
+.food-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+.actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actions .buy-btn {
+  background-color: orange;
+  color: white;
+}
+
+.actions .cart-btn {
+  font-size: 20px;
+  background: none;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
